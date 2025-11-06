@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script> window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        ::-webkit-scrollbar { display: none; }
+        body { font-family: 'Poppins', sans-serif; }
+        @keyframes scroll {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        .animate-scroll {
+            animation: scroll 30s linear infinite;
+        }
+        .group:hover .group-hover\:block { display: block; }
+        .group .group-hover\:block { display: none; }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-green': '#8DC63F',
+                        'brand-purple': '#662D91',
+                        'brand-cream': '#F1EABF',
+                        'brand-dark-green': '#4A6B4C',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header Section: Scrolling Ticker -->
+    <header id="scrolling-header" class="bg-brand-dark-green text-white py-2 overflow-hidden">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex-1 relative h-6">
+                <div class="absolute whitespace-nowrap animate-scroll">
+                    <span class="mx-4">Welcome to Oli Cleaning Services</span>
+                    <span class="mx-4 text-brand-green font-semibold">Commercial Cleaning</span>
+                    <span class="mx-4">Office Cleaning</span>
+                    <span class="mx-4">Small Medical Facility Cleaning</span>
+                    <span class="mx-4 text-brand-green font-semibold">Residential Cleaning</span>
+                    <span class="mx-4">Standard Home Cleaning</span>
+                    <span class="mx-4">Deep Cleaning</span>
+                    <span class="mx-4">Move-in/out Cleaning</span>
+                </div>
+            </div>
+            <a href="#contact-form" class="hidden md:inline-block bg-brand-green text-white font-bold py-2 px-4 rounded-md hover:bg-opacity-90 transition-colors whitespace-nowrap">Book Now</a>
+        </div>
+    </header>
+
+    <!-- Menu Bar Section -->
+    <nav id="header" class="bg-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-2">
+                <div class="flex-shrink-0">
+                    <img src="https://leanlivingjourney.com/wp-content/uploads/2025/11/Log.webp" alt="Oli Cleaning Services Logo" class="h-20 w-auto">
+                </div>
+                <div class="hidden lg:flex items-center space-x-6 text-sm font-medium text-gray-600">
+                    <a href="#" class="hover:text-brand-purple transition-colors">Home</a>
+                    <a href="#about-us" class="hover:text-brand-purple transition-colors">About</a>
+                    <a href="#why-hire-us" class="hover:text-brand-purple transition-colors">Why Hire Us</a>
+                    <div class="relative group">
+                        <button class="hover:text-brand-purple transition-colors flex items-center">
+                            Our Cleaning Services <i class="fa-solid fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div class="absolute top-full left-0 mt-2 w-64 bg-white rounded-md shadow-lg py-2 z-20 group-hover:block">
+                            <a href="#commercial-cleaning" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-brand-purple">Commercial Cleaning</a>
+                            <a href="#office-cleaning" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-brand-purple">Office Cleaning</a>
+                            <a href="#medical-cleaning" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-brand-purple">Small Medical Facility Cleaning</a>
+                            <a href="#residential-cleaning" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-brand-purple">Residential Cleaning</a>
+                            <a href="#standard-cleaning" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-brand-purple">Standard Home Cleaning</a>
+                            <a href="#deep-cleaning" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-brand-purple">Deep Cleaning</a>
+                            <a href="#move-out-cleaning" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-brand-purple">Move-in/out Cleaning</a>
+                        </div>
+                    </div>
+                    <a href="#" class="hover:text-brand-purple transition-colors">Locations</a>
+                    <a href="#" class="hover:text-brand-purple transition-colors">Blog</a>
+                    <a href="#contact-us" class="hover:text-brand-purple transition-colors">Contact</a>
+                </div>
+                <div class="flex items-center space-x-3">
+                    <button class="text-gray-500 hover:text-brand-purple transition-colors"><i class="fa-solid fa-search"></i></button>
+                    <a href="#contact-form" class="hidden md:inline-block bg-brand-purple text-white font-bold py-2 px-5 rounded-md hover:bg-opacity-90 transition-colors text-sm">Get a Quote</a>
+                    <a href="tel:1234567890" class="hidden sm:inline-block bg-brand-green text-white font-bold py-2 px-5 rounded-md hover:bg-opacity-90 transition-colors text-sm">Call Now</a>
+                    <button class="lg:hidden text-gray-600">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="relative bg-black text-white h-[800px] flex items-center">
+            <div class="absolute inset-0 z-0">
+                <img class="w-full h-full object-cover opacity-50" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/1934c11972-9d4dc97c56a70c6345a3.png" alt="A high-resolution photo of a bright modern office lobby on the left fading into a cozy, tidy living room on the right, soft gradient overlay for text contrast, photorealistic, daylight interior" />
+            </div>
+            <div class="relative z-10 container mx-auto px-4 text-left">
+                <div class="max-w-2xl">
+                    <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-4">Sparkling offices and spotless homes — Reliable commercial and residential cleaning across the USA</h1>
+                    <p class="text-lg md:text-xl text-gray-200 mb-8">Professional, insured cleaning teams for offices, small medical facilities, regular home cleanings, deep cleans, and move‑ins/outs — book online in minutes.</p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 mb-8">
+                        <a href="#contact-form" class="bg-brand-green text-white font-bold py-3 px-8 rounded-md hover:bg-opacity-90 transition-colors text-lg text-center" aria-label="Get a free cleaning quote">Get a Free Quote</a>
+                        <a href="#" class="bg-white/20 backdrop-blur-sm text-white font-bold py-3 px-8 rounded-md hover:bg-white/30 transition-colors text-lg text-center" aria-label="Book cleaning now — check availability">Book Now — Same‑week availability</a>
+                    </div>
+                    <div class="space-y-2 text-gray-300 mb-10">
+                        <p><i class="fa-solid fa-check-circle text-brand-green mr-2"></i>Trusted by local businesses and homeowners nationwide</p>
+                        <p><i class="fa-solid fa-check-circle text-brand-green mr-2"></i>Background‑checked, fully insured cleaning professionals</p>
+                        <p><i class="fa-solid fa-check-circle text-brand-green mr-2"></i>Eco‑friendly products available; HEPA and medical‑grade options for clinics</p>
+                        <p><i class="fa-solid fa-check-circle text-brand-green mr-2"></i>Transparent pricing with instant online booking</p>
+                    </div>
+                    <div class="border-t border-white/20 pt-6">
+                        <div class="flex flex-col sm:flex-row items-start sm:items-center space-y-4 sm:space-y-0 sm:space-x-6 text-sm">
+                            <div class="flex items-center space-x-4">
+                                <span class="flex items-center"><i class="fa-solid fa-shield-halved text-brand-green mr-2"></i>Insured</span>
+                                <span class="flex items-center"><i class="fa-solid fa-user-check text-brand-green mr-2"></i>Background-checked</span>
+                                <span class="flex items-center"><i class="fa-solid fa-star text-brand-green mr-2"></i>Rated 4.8/5</span>
+                            </div>
+                            <div class="italic text-gray-400">
+                                <p>“Prompt, thorough, and professional” — Office Manager, Chicago</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about-us" class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <h2 class="text-3xl font-bold text-brand-purple">About Oli Cleaning Services</h2>
+                        <p class="text-gray-600 leading-relaxed">Oli Cleaning Services was founded on a simple principle: to provide a cleaning service that is as reliable and professional as it is thorough. We believe a clean environment is a healthy and productive one, whether it's your home or your workplace. Our journey began with a small team dedicated to exceptional quality, and today, we are proud to serve communities across the nation.</p>
+                        <p class="text-gray-600 leading-relaxed">Our cleaners are not just employees; they are trained professionals who are background-checked, insured, and passionate about what they do. We invest in the best eco-friendly products and state-of-the-art equipment to deliver a sparkle you can see and feel.</p>
+                        <a href="#" class="inline-block bg-brand-dark-green text-white font-bold py-3 px-6 rounded-md hover:bg-opacity-90 transition-colors">Learn More About Us</a>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="h-96 overflow-hidden rounded-lg shadow-lg">
+                           <img class="w-full h-full object-cover" src="https://leanlivingjourney.com/wp-content/uploads/2025/11/IMG_2995.jpg" />
+                        </div>
+                        <div class="relative h-96 overflow-hidden rounded-lg shadow-lg">
+                            <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/233670e77d-dd8598c135ca95289ec6.png" alt="Smiling woman watching a short video on a tablet in a clean living room, home setting" />
+                            <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                                <button class="bg-white/30 backdrop-blur-sm text-white h-20 w-20 rounded-full flex items-center justify-center hover:bg-white/50 transition-all">
+                                    <i class="fa-solid fa-play text-3xl ml-1"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Hire Us Section -->
+        <section id="why-hire-us" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold text-brand-purple mb-4">Why Hire Us?</h2>
+                <p class="max-w-3xl mx-auto text-gray-600 mb-12">We deliver more than just a clean space. We provide peace of mind, reliability, and a commitment to excellence that sets us apart.</p>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <div class="h-56 overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/3493dc68ad-86efe9ef13070ef69b53.png" alt="Close-up of a gloved hand using an eco-friendly spray to clean a glass surface, sparkling clean" />
+                        </div>
+                        <div class="p-6 text-left">
+                            <h3 class="font-bold text-xl mb-2 text-brand-dark-green">Eco-Friendly Products</h3>
+                            <p class="text-gray-600">We use safe, non-toxic, and effective cleaning solutions that are better for your family, pets, and the environment.</p>
+                        </div>
+                    </div>
+                    <!-- Card 2 (Video) -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group relative">
+                        <div class="h-56 overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/882da504cc-35f45de1d1b57c923a9d.png" alt="A team of uniformed cleaners posing proudly with their equipment in a brightly lit office" />
+                        </div>
+                        <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                            <button class="bg-white/30 backdrop-blur-sm text-white h-16 w-16 rounded-full flex items-center justify-center hover:bg-white/50 transition-all"><i class="fa-solid fa-play text-2xl ml-1"></i></button>
+                        </div>
+                        <div class="p-6 text-left">
+                            <h3 class="font-bold text-xl mb-2 text-brand-dark-green">Vetted Professionals</h3>
+                            <p class="text-gray-600">Our team is rigorously background-checked, trained, and fully insured for your complete peace of mind.</p>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                         <div class="h-56 overflow-hidden">
+                             <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/1541b6d2a2-5459b883610d8f9e751e.png" alt="A digital calendar on a tablet showing flexible booking slots, modern and clean interface" />
+                         </div>
+                         <div class="p-6 text-left">
+                             <h3 class="font-bold text-xl mb-2 text-brand-dark-green">Flexible Scheduling</h3>
+                             <p class="text-gray-600">Book, manage, and reschedule your cleanings effortlessly online, with same-week availability.</p>
+                         </div>
+                    </div>
+                     <!-- Card 4 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <div class="h-56 overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/2850c1e50c-07718968419ff5d832d8.png" alt="A satisfaction guarantee seal or badge, professionally designed with a checkmark and stars" />
+                        </div>
+                        <div class="p-6 text-left">
+                            <h3 class="font-bold text-xl mb-2 text-brand-dark-green">Satisfaction Guaranteed</h3>
+                            <p class="text-gray-600">If you're not 100% satisfied, we'll come back and re-clean for free. Your happiness is our priority.</p>
+                        </div>
+                    </div>
+                     <!-- Card 5 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                         <div class="h-56 overflow-hidden">
+                             <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/f067137803-32bbf8ad95d90727d515.png" alt="A cleaner using a high-efficiency particulate air (HEPA) vacuum in a medical clinic waiting room" />
+                         </div>
+                         <div class="p-6 text-left">
+                             <h3 class="font-bold text-xl mb-2 text-brand-dark-green">Advanced Equipment</h3>
+                             <p class="text-gray-600">We use HEPA vacuums and medical-grade disinfectants to ensure the deepest, most hygienic clean possible.</p>
+                         </div>
+                    </div>
+                     <!-- Card 6 (Video) -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group relative">
+                         <div class="h-56 overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/492d6ee9d7-cfd8d9bdf14c9f6b8999.png" alt="A friendly customer support agent with a headset smiling, bright and welcoming office background" />
+                         </div>
+                         <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                            <button class="bg-white/30 backdrop-blur-sm text-white h-16 w-16 rounded-full flex items-center justify-center hover:bg-white/50 transition-all"><i class="fa-solid fa-play text-2xl ml-1"></i></button>
+                         </div>
+                         <div class="p-6 text-left">
+                             <h3 class="font-bold text-xl mb-2 text-brand-dark-green">Dedicated Support</h3>
+                             <p class="text-gray-600">Our customer service team is always ready to assist you with any questions or special requests.</p>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How Oli Maid Can Help Section -->
+        <section id="how-oli-can-help" class="py-20 bg-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold text-brand-purple mb-4">How Oli Maid Can Help</h2>
+                <p class="max-w-3xl mx-auto text-gray-600 mb-12">From daily upkeep to specialized deep cleans, we offer a comprehensive suite of services designed to make your space shine and give you back your valuable time.</p>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="text-left space-y-4">
+                        <div class="h-64 rounded-lg overflow-hidden shadow-lg">
+                            <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/b13d24fa14-c3260a30596f439e671f.png" alt="A pristine corporate office after a professional cleaning, with gleaming floors and organized desks, bright modern interior" />
+                        </div>
+                        <h3 class="font-bold text-xl text-brand-dark-green">Immaculate Workspaces</h3>
+                        <p class="text-gray-600">Boost productivity and impress clients with a consistently clean and professional office environment.</p>
+                    </div>
+                    <div class="text-left space-y-4">
+                        <div class="h-64 rounded-lg overflow-hidden shadow-lg">
+                            <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/1c956d510b-60ac9d39501d6ef5df1e.png" alt="A sanitized and sterile-looking medical examination room, highlighting cleanliness and hygiene" />
+                        </div>
+                        <h3 class="font-bold text-xl text-brand-dark-green">Hygienic Medical Facilities</h3>
+                        <p class="text-gray-600">Ensure patient safety and compliance with our specialized cleaning for small medical clinics.</p>
+                    </div>
+                    <div class="text-left space-y-4">
+                        <div class="h-64 rounded-lg overflow-hidden shadow-lg">
+                            <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/d39505d6b4-e0f4f91351e6814901ec.png" alt="A cozy and spotless living room, with sunlight streaming in, looking fresh and inviting" />
+                        </div>
+                        <h3 class="font-bold text-xl text-brand-dark-green">Spotless Homes</h3>
+                        <p class="text-gray-600">Enjoy a healthier, more comfortable living space with our recurring or one-time home cleaning services.</p>
+                    </div>
+                    <div class="text-left space-y-4">
+                        <div class="h-64 rounded-lg overflow-hidden shadow-lg">
+                            <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/362a389b16-f3ea6de4c02deefdfd48.png" alt="An empty apartment with sparkling clean floors and windows, ready for new occupants" />
+                        </div>
+                        <h3 class="font-bold text-xl text-brand-dark-green">Stress-Free Moves</h3>
+                        <p class="text-gray-600">Secure your deposit or prepare your new home with our thorough move-in/out cleaning services.</p>
+                    </div>
+                </div>
+                <div class="mt-12">
+                    <a href="#" class="inline-block bg-brand-green text-white font-bold py-3 px-8 rounded-md hover:bg-opacity-90 transition-colors">Learn More About Our Process</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Commercial Cleaning Section -->
+        <section id="commercial-cleaning" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="grid lg:grid-cols-5 gap-12 items-start">
+                    <div class="lg:col-span-3 space-y-8">
+                        <h2 class="text-3xl font-bold text-brand-purple">Commercial Cleaning: A Professional Touch</h2>
+                        <p class="text-gray-600">We provide comprehensive cleaning solutions tailored for commercial spaces, ensuring a pristine environment for your employees and clients. Our systematic approach guarantees no detail is overlooked.</p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                               <div class="flex-shrink-0 w-24 h-24 rounded-lg overflow-hidden shadow-md">
+                                   <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/197060a190-64699ebfca550616b4c1.png" alt="Professional cleaner in uniform assessing a commercial office space with a checklist on a tablet, modern office" />
+                               </div>
+                               <div>
+                                   <h4 class="font-bold text-lg text-brand-dark-green">1. Site Assessment & Custom Plan</h4>
+                                   <p class="text-gray-600">We begin with a thorough walkthrough to create a cleaning checklist tailored to your specific business needs.</p>
+                               </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                               <div class="flex-shrink-0 w-24 h-24 rounded-lg overflow-hidden shadow-md">
+                                   <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/bea44cd31f-6d49ce9590cd031387a2.png" alt="Cleaner disinfecting high-touch surfaces like elevator buttons and door handles in a corporate building" />
+                               </div>
+                               <div>
+                                   <h4 class="font-bold text-lg text-brand-dark-green">2. High-Touch Point Disinfection</h4>
+                                   <p class="text-gray-600">Our team focuses on disinfecting doorknobs, light switches, and common areas to reduce germ spread.</p>
+                               </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                               <div class="flex-shrink-0 w-24 h-24 rounded-lg overflow-hidden shadow-md">
+                                   <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/d23d3bc20b-8e68740b8b028ba3fcb9.png" alt="A floor polishing machine being used on a large commercial floor, resulting in a high-gloss finish" />
+                               </div>
+                               <div>
+                                   <h4 class="font-bold text-lg text-brand-dark-green">3. Floor Care & Maintenance</h4>
+                                   <p class="text-gray-600">From vacuuming carpets to mopping and polishing hard surfaces, we ensure your floors are immaculate.</p>
+                               </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                               <div class="flex-shrink-0 w-24 h-24 rounded-lg overflow-hidden shadow-md">
+                                   <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/19be9d30ff-d01a017bdc89938d2086.png" alt="A cleaning supervisor reviewing a completed checklist, ensuring all tasks meet quality standards" />
+                               </div>
+                               <div>
+                                   <h4 class="font-bold text-lg text-brand-dark-green">4. Quality Assurance Check</h4>
+                                   <p class="text-gray-600">A final inspection is conducted to ensure our high standards are met before we consider the job complete.</p>
+                               </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-2 space-y-6">
+                        <div class="relative h-64 w-full rounded-lg shadow-lg overflow-hidden group">
+                           <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/1d2a010ed1-467aacc316c1347714a8.png" alt="Time-lapse video of a cleaning crew efficiently cleaning a large open-plan office overnight" />
+                           <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                               <button class="bg-white/30 backdrop-blur-sm text-white h-16 w-16 rounded-full flex items-center justify-center hover:bg-white/50 transition-all"><i class="fa-solid fa-play text-2xl ml-1"></i></button>
+                           </div>
+                        </div>
+                        <h4 class="font-bold text-lg text-brand-dark-green">See Our Team in Action</h4>
+                        <p class="text-gray-600">Watch how our efficient and professional teams transform commercial spaces overnight.</p>
+                        
+                        <div class="relative h-64 w-full rounded-lg shadow-lg overflow-hidden group">
+                           <img class="w-full h-full object-cover" src="https://imagedelivery.net/prdk5K_qH_NKqOyMYF8JEg/16629b65-b211-45ec-7dab-4c566e17f500/imageSM" alt="A business owner giving a testimonial about the positive impact of Oli Cleaning on their workplace" />
+                           <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                               <button class="bg-white/30 backdrop-blur-sm text-white h-16 w-16 rounded-full flex items-center justify-center hover:bg-white/50 transition-all"><i class="fa-solid fa-play text-2xl ml-1"></i></button>
+                           </div>
+                        </div>
+                        <h4 class="font-bold text-lg text-brand-dark-green">Client Testimonials</h4>
+                        <p class="text-gray-600">Hear from satisfied business owners about the reliability and quality of our commercial services.</p>
+                        
+                        <a href="#contact-form" class="inline-block w-full text-center bg-brand-green text-white font-bold py-3 px-8 rounded-md hover:bg-opacity-90 transition-colors mt-4">Book Commercial Cleaning</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Office cleaning Section -->
+        
+        <section id="commercial-cleaning" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="grid lg:grid-cols-5 gap-12 items-start">
+                    <div class="lg:col-span-3 space-y-8">
+                        <h2 class="text-3xl font-bold text-brand-purple">Office cleaning: A Professional Touch</h2>
+                        <p class="text-gray-600">We provide comprehensive cleaning solutions tailored for Office spaces, ensuring a pristine environment for your employees and clients. Our systematic approach guarantees no detail is overlooked.</p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                               <div class="flex-shrink-0 w-24 h-24 rounded-lg overflow-hidden shadow-md">
+                                   <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/197060a190-64699ebfca550616b4c1.png" alt="Professional cleaner in uniform assessing a commercial office space with a checklist on a tablet, modern office" />
+                               </div>
+                               <div>
+                                   <h4 class="font-bold text-lg text-brand-dark-green">1. Site Assessment & Custom Plan</h4>
+                                   <p class="text-gray-600">We begin with a thorough walkthrough to create a cleaning checklist tailored to your specific business needs.</p>
+                               </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                               <div class="flex-shrink-0 w-24 h-24 rounded-lg overflow-hidden shadow-md">
+                                   <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/bea44cd31f-6d49ce9590cd031387a2.png" alt="Cleaner disinfecting high-touch surfaces like elevator buttons and door handles in a corporate building" />
+                               </div>
+                               <div>
+                                   <h4 class="font-bold text-lg text-brand-dark-green">2. High-Touch Point Disinfection</h4>
+                                   <p class="text-gray-600">Our team focuses on disinfecting doorknobs, light switches, and common areas to reduce germ spread.</p>
+                               </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                               <div class="flex-shrink-0 w-24 h-24 rounded-lg overflow-hidden shadow-md">
+                                   <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/d23d3bc20b-8e68740b8b028ba3fcb9.png" alt="A floor polishing machine being used on a large commercial floor, resulting in a high-gloss finish" />
+                               </div>
+                               <div>
+                                   <h4 class="font-bold text-lg text-brand-dark-green">3. Floor Care & Maintenance</h4>
+                                   <p class="text-gray-600">From vacuuming carpets to mopping and polishing hard surfaces, we ensure your floors are immaculate.</p>
+                               </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                               <div class="flex-shrink-0 w-24 h-24 rounded-lg overflow-hidden shadow-md">
+                                   <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/19be9d30ff-d01a017bdc89938d2086.png" alt="A cleaning supervisor reviewing a completed checklist, ensuring all tasks meet quality standards" />
+                               </div>
+                               <div>
+                                   <h4 class="font-bold text-lg text-brand-dark-green">4. Quality Assurance Check</h4>
+                                   <p class="text-gray-600">A final inspection is conducted to ensure our high standards are met before we consider the job complete.</p>
+                               </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-2 space-y-6">
+                        <div class="relative h-64 w-full rounded-lg shadow-lg overflow-hidden group">
+                           <img class="w-full h-full object-cover" src="https://media.istockphoto.com/id/1222545468/photo/multicultural-team-of-cleaners-working-in-modern-open-space-office.jpg?s=612x612&w=0&k=20&c=uAY9UAXZ2RVtx8CLHLb67L6Sqxsd2ybqq3jgtX_Qm6k=" alt="Time-lapse video of a cleaning crew efficiently cleaning a large open-plan office overnight" />
+                           <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                               <button class="bg-white/30 backdrop-blur-sm text-white h-16 w-16 rounded-full flex items-center justify-center hover:bg-white/50 transition-all"><i class="fa-solid fa-play text-2xl ml-1"></i></button>
+                           </div>
+                        </div>
+                        <h4 class="font-bold text-lg text-brand-dark-green">See Our Team in Action</h4>
+                        <p class="text-gray-600">Watch how our efficient and professional teams transform commercial spaces overnight.</p>
+                        
+                        <div class="relative h-64 w-full rounded-lg shadow-lg overflow-hidden group">
+                           <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/3679e68afb-2ddb1c6b55dc0525509d.png" alt="A business owner giving a testimonial about the positive impact of Oli Cleaning on their workplace" />
+                           <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                               <button class="bg-white/30 backdrop-blur-sm text-white h-16 w-16 rounded-full flex items-center justify-center hover:bg-white/50 transition-all"><i class="fa-solid fa-play text-2xl ml-1"></i></button>
+                           </div>
+                        </div>
+                        <h4 class="font-bold text-lg text-brand-dark-green">Client Testimonials</h4>
+                        <p class="text-gray-600">Hear from satisfied business owners about the reliability and quality of our Office cleaning services.</p>
+                        
+                        <a href="#contact-form" class="inline-block w-full text-center bg-brand-green text-white font-bold py-3 px-8 rounded-md hover:bg-opacity-90 transition-colors mt-4">Book Office cleaning</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Part Of the Authority Brand Family Section -->
+        <section id="brand-family" class="py-20 bg-brand-dark-green text-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold mb-4">Part of the Authority Brand Family</h2>
+                <p class="max-w-3xl mx-auto text-gray-300 mb-12">Oli Cleaning is proud to be part of a trusted network of service brands dedicated to excellence and customer satisfaction.</p>
+                <div class="relative overflow-hidden h-24">
+                    <div class="absolute flex whitespace-nowrap animate-scroll">
+                        <div class="flex items-center justify-center w-64 mx-4">
+                            <img class="h-12 w-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/2c2dce0ea0-66edcb18a035d66e96c8.png" alt="Elegant logo for" />
+                        </div>
+                        <div class="flex items-center justify-center w-64 mx-4">
+                            <img class="h-12 w-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/4da7cae88f-a2dad56a65bd7eb32f6b.png" alt="Bold logo for" />
+                        </div>
+                        <div class="flex items-center justify-center w-64 mx-4">
+                            <img class="h-12 w-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/78039bed44-95507a2ac4794b000ba9.png" alt="Modern logo for" />
+                        </div>
+                        <div class="flex items-center justify-center w-64 mx-4">
+                            <img class="h-12 w-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/a0550ab3ed-07b68df98364569b5149.png" alt="Friendly logo for" />
+                        </div>
+                        <div class="flex items-center justify-center w-64 mx-4">
+                            <img class="h-12 w-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/885b3ea25e-a91493756407bdb99e95.png" alt="Sleek logo for" />
+                        </div>
+                        <!-- Duplicate for seamless scroll -->
+                        <div class="flex items-center justify-center w-64 mx-4">
+                            <img class="h-12 w-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/2c2dce0ea0-66edcb18a035d66e96c8.png" alt="Elegant logo for" />
+                        </div>
+                        <div class="flex items-center justify-center w-64 mx-4">
+                            <img class="h-12 w-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/4da7cae88f-a2dad56a65bd7eb32f6b.png" alt="Bold logo for" />
+                        </div>
+                        <div class="flex items-center justify-center w-64 mx-4">
+                            <img class="h-12 w-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/78039bed44-95507a2ac4794b000ba9.png" alt="Modern logo for" />
+                        </div>
+                        <div class="flex items-center justify-center w-64 mx-4">
+                            <img class="h-12 w-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/a0550ab3ed-07b68df98364569b5149.png" alt="Friendly logo for" />
+                        </div>
+                        <div class="flex items-center justify-center w-64 mx-4">
+                            <img class="h-12 w-auto object-contain" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/885b3ea25e-a91493756407bdb99e95.png" alt="Sleek logo for" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact-us" class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-5xl mx-auto bg-gray-50 p-8 sm:p-12 rounded-lg shadow-lg grid md:grid-cols-2 gap-12">
+                    <div class="space-y-6">
+                        <h2 class="text-3xl font-bold text-brand-purple">Get in Touch</h2>
+                        <p class="text-gray-600">Have questions or ready to book? Contact us today! Our team is ready to assist you with all your cleaning needs. Get a free, no-obligation quote online in minutes.</p>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-brand-green/10 text-brand-green h-12 w-12 rounded-full flex items-center justify-center">
+                                    <i class="fa-solid fa-map-marker-alt text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Our Headquarters</h4>
+                                    <p class="text-gray-600">123 Clean St, Suite 100, Sparkle City, USA 90210</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-brand-green/10 text-brand-green h-12 w-12 rounded-full flex items-center justify-center">
+                                    <i class="fa-solid fa-envelope text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Email Us</h4>
+                                    <p class="text-gray-600">contact@oliservices.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-brand-green/10 text-brand-green h-12 w-12 rounded-full flex items-center justify-center">
+                                    <i class="fa-solid fa-phone text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Call Us</h4>
+                                    <p class="text-gray-600">(123) 456-7890</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="contact-form" class="space-y-4">
+                        <h3 class="text-2xl font-bold text-brand-dark-green">Request a Free Quote</h3>
+                        <form action="#" method="POST" class="space-y-4">
+                            <div>
+                                <label for="name" class="sr-only">Full Name</label>
+                                <input type="text" name="name" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-brand-purple focus:border-brand-purple" placeholder="Full Name" required>
+                            </div>
+                            <div>
+                                <label for="email" class="sr-only">Email Address</label>
+                                <input type="email" name="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-brand-purple focus:border-brand-purple" placeholder="Email Address" required>
+                            </div>
+                             <div>
+                                <label for="service" class="sr-only">Service Type</label>
+                                <select id="service" name="service" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-brand-purple focus:border-brand-purple text-gray-500" required>
+                                    <option value="" disabled selected>Select a Service</option>
+                                    <option value="commercial">Commercial Cleaning</option>
+                                    <option value="office">Office Cleaning</option>
+                                    <option value="medical">Small Medical Facility</option>
+                                    <option value="residential">Residential Cleaning</option>
+                                    <option value="standard">Standard Home Cleaning</option>
+                                    <option value="deep">Deep Cleaning</option>
+                                    <option value="move">Move-in/out Cleaning</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="message" class="sr-only">Message</label>
+                                <textarea name="message" id="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-brand-purple focus:border-brand-purple" placeholder="Tell us about your cleaning needs..."></textarea>
+                            </div>
+                            <div>
+                                <button type="submit" class="w-full bg-brand-purple text-white font-bold py-3 px-6 rounded-md hover:bg-opacity-90 transition-colors">Submit Request</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer id="footer" class="bg-brand-dark-green text-gray-300">
+        <div class="container mx-auto px-4 py-16">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div class="space-y-4">
+                    <img src="https://leanlivingjourney.com/wp-content/uploads/2025/11/S-450-Logo.png" alt="Oli Cleaning Services Logo" class="h-16 w-auto bg-white/90 p-2 rounded-md">
+                    <p class="text-sm">Providing reliable and professional cleaning services for homes and businesses nationwide. Your satisfaction is our guarantee.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-brand-green">Home</a></li>
+                        <li><a href="#about-us" class="hover:text-brand-green">About Us</a></li>
+                        <li><a href="#commercial-cleaning" class="hover:text-brand-green">Services</a></li>
+                        <li><a href="#" class="hover:text-brand-green">Blog</a></li>
+                        <li><a href="#contact-us" class="hover:text-brand-green">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">Service Area</h4>
+                    <div class="h-40 w-full bg-gray-700 rounded-md overflow-hidden">
+                        <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/ca64ed2cb2-31e6e1fd3a381a7619ad.png" alt="A map of the USA with major metropolitan areas highlighted, indicating a nationwide service area, modern design" />
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-brand-green"><i class="fa-brands fa-facebook-f text-xl"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-brand-green"><i class="fa-brands fa-instagram text-xl"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-brand-green"><i class="fa-brands fa-linkedin-in text-xl"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-brand-green"><i class="fa-brands fa-twitter text-xl"></i></a>
+                    </div>
+                    <h4 class="font-bold text-white mt-6 mb-4">We Accept</h4>
+                    <div class="flex space-x-2">
+                        <i class="fa-brands fa-cc-visa text-3xl text-gray-400"></i>
+                        <i class="fa-brands fa-cc-mastercard text-3xl text-gray-400"></i>
+                        <i class="fa-brands fa-cc-amex text-3xl text-gray-400"></i>
+                        <i class="fa-brands fa-cc-paypal text-3xl text-gray-400"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-black/20 py-4">
+            <div class="container mx-auto px-4 text-center text-sm text-gray-400">
+                <p>&copy; 2025 Oli Cleaning Services. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
